@@ -1,4 +1,4 @@
-# Using llama.cpp with arm64 with Mali GPUs
+# Using llama.cpp with arm64 devices with Mali GPU
 
 Tested on Orange Pi 5 Plus with 16GB configuration (with ARM Mali-G610 MP4 GPU), tested work perfectly.
 

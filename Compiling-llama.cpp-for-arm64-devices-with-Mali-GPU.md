@@ -1,5 +1,9 @@
 # Using llama.cpp with arm64 devices with Mali GPU
 
+## Preview of code assistant model
+![image](https://github.com/minfaatong/llama.cpp/assets/626341/a7370bad-c022-4c7a-aa40-3607ba6bfa37)
+
+
 Tested on Orange Pi 5 Plus with 16GB configuration (with ARM Mali-G610 MP4 GPU), tested work perfectly.
 
 ## Installing required dependencies
